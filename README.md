@@ -1,5 +1,3 @@
-<img src="https://github.com/nazmus-sakib-dipto.png" width="110" align="right" alt="Nazmus Sakib">
-
 # Hi, I'm Nazmus Sakib 👋
 
 **Junior Software Developer** at Techno Developers Thrill, Dhaka.
